@@ -1,6 +1,6 @@
 ---
-name: "example.com"
-description: ""
+title: "example.com"
+description: "example site"
 ---
 
 
